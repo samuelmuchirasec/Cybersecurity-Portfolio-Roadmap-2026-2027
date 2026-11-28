@@ -178,3 +178,10 @@ Connect
   <a href="https://www.linkedin.com/in/samuel-murimi-39a3b53a4/">LinkedIn</a>
 </p>Samuel Murimi Muchira
 Cybersecurity Practitioner | SOC Operations | Vulnerability Assessment | Information Security
+<p align="center">
+  <img
+    src="assets/cybersecurity-roadmap.png"
+    alt="Cybersecurity Portfolio Roadmap 2026–2027"
+    width="100%"
+  />
+</p>
