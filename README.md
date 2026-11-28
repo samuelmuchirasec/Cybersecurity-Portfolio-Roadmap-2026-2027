@@ -1,5 +1,11 @@
 # Cybersecurity Portfolio Roadmap 2026–2027
-
+<p align="center">
+  <img
+    src="assets/cybersecurity-roadmap.png"
+    alt="Cybersecurity Portfolio Roadmap 2026–2027"
+    width="100%"
+  />
+</p>
 <div align="center">
 
 <img src="assets/cybersecurity-roadmap.png" alt="Cybersecurity Portfolio Roadmap 2026–2027" width="100%" />
